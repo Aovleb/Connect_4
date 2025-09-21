@@ -37,5 +37,8 @@ $_SESSION["grille"] = $grille;
         </table>
         <br><input type="submit" value="Démarrer la partie">
     </form>
+    <footer>
+        <p>Made by Yanis Groffier</p>
+    </footer>
 </body>
 </html>

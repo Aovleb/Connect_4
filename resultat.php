@@ -9,11 +9,16 @@
     <link rel="stylesheet" href="Style.css">
 </head>
 <body>
-<h1>Puissance 4</h1>
-<?php
-session_start();
-?>
-<p>Vous avez gagné</p>
-<a href="index.php">
-    <input type="submit" value="Recommencer">
-</a>
+    <h1>Puissance 4</h1>
+    <?php
+    session_start();
+    ?>
+    <p>Vous avez gagné</p>
+    <a href="index.php">
+        <input type="submit" value="Recommencer">
+    </a>
+    <footer>
+        <p>Made by Yanis Groffier</p>
+    </footer>
+</body>
+</html>

@@ -125,5 +125,8 @@ session_start();
         </table>
         <input type='submit' value='Valider'>
     </form>
+    <footer>
+        <p>Made by Yanis Groffier</p>
+    </footer>
 </body>
 </html>
