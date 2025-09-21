@@ -1,0 +1,64 @@
+*{
+    font-family: 'Silkscreen', sans-serif;
+    text-align: center;
+}
+
+body{
+    background-color: black;
+    color: white;
+}
+
+.choixAlignes{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.grilleDeJeu{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.case{
+    width: 1.5em;
+    height: 1.5em;
+}
+
+.case0{
+    opacity: 15%;
+    border-radius: 25%;
+    background-color: white;
+    width: 1.5em;
+    height: 1.5em;
+}
+
+.case-1{
+
+    border-radius: 50%;
+    background-color: crimson;
+    color: crimson;
+    width: 1.5em;
+    height: 1.5em;
+}
+
+.case1{
+    border-radius: 50%;
+    background-color: #ffc002;
+    color: #ffc002;
+    width: 1.5em;
+    height: 1.5em;
+}
+
+input[type='submit']{
+    background-color: black;
+    border: 1px solid black;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+input[type='submit']:hover{
+    background-color: white;
+    border: 1px solid white;
+    color: black;
+    transform: scale(1.1);
+}
